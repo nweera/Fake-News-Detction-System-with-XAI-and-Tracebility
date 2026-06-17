@@ -1,0 +1,28 @@
+{
+  "model": "RoBERTa_MTL",
+  "base_model": "roberta-base",
+  "alpha": 0.7,
+  "beta": 0.3,
+  "metrics": {
+    "eval_loss": 0.2597254812717438,
+    "eval_accuracy": 0.9003083247687564,
+    "eval_precision": 0.9022731011936037,
+    "eval_recall": 0.9003083247687564,
+    "eval_f1": 0.9001864477940887,
+    "eval_runtime": 7.4012,
+    "eval_samples_per_second": 262.929,
+    "eval_steps_per_second": 8.242,
+    "epoch": 5.0,
+    "eval_sentiment_accuracy": 0.9239465570400822
+  },
+  "confusion_matrix": [
+    [
+      842,
+      131
+    ],
+    [
+      63,
+      910
+    ]
+  ]
+}

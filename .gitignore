@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+Blockchain/alastria-deployContract/.env
+best_RoBERTa_MTL/model.safetensors

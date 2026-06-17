@@ -1,0 +1,9 @@
+gradio==6.16.0
+pandas>=2.0,<3
+torch>=2.0
+transformers>=4.30
+captum>=0.6
+numpy>=1.24,<2
+python-dotenv>=1.0
+web3>=6.0
+safetensors>=0.4
